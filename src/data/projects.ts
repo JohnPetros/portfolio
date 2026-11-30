@@ -32,7 +32,7 @@ export type Project = {
 }
 
 export const PROJECTS: Project[] = [
-  // ── Academic (5) ── order = semester sequence
+  // ── Academic (6) ── order = semester sequence
   {
     id: 'smart-farming',
     kind: 'academic',
@@ -886,6 +886,202 @@ export const PROJECTS: Project[] = [
             pt: 'Aproveitamento estratégico da parceria com o cliente',
             en: 'Strategic use of client partnership',
             es: 'Aprovechamiento estratégico de la alianza con el cliente',
+          },
+        },
+      ],
+    },
+  },
+  {
+    id: 'shifu',
+    kind: 'academic',
+    order: 6,
+    eyebrow: { pt: '2026/2 · GSW', en: '2026/2 · GSW', es: '2026/2 · GSW' },
+    title: 'Shifu',
+    tagline: {
+      pt: 'Mentor virtual que **diagnostica, guia e mede** o desenvolvimento de habilidades, com **IA consciente** que nunca entrega a resposta pronta.',
+      en: 'Virtual mentor that **diagnoses, guides and measures** skill development, with **mindful AI** that never hands over the answer.',
+      es: 'Mentor virtual que **diagnostica, guía y mide** el desarrollo de habilidades, con **IA consciente** que nunca entrega la respuesta lista.',
+    },
+    layout: 'web',
+    cover: '/images/projects/shifu/goal-graph-page.png',
+    gallery: [
+      '/images/projects/shifu/goal-graph-page.png',
+      '/images/projects/shifu/code-activity-page.png',
+      '/images/projects/shifu/skill-page.png',
+      '/images/projects/shifu/mentor-page.png',
+      '/images/projects/shifu/progress-page.png',
+      '/images/projects/shifu/goals-page.png',
+    ],
+    techs: ['typescript', 'react', 'python', 'fastapi', 'postgresql', 'aws'],
+    links: { code: 'https://github.com/CtrI-Alt-Del/shifu' },
+    detail: {
+      about: {
+        pt: 'Assistente virtual de **desenvolvimento de habilidades** criado com a GSW. Ele descobre o ponto de partida real do aprendiz, monta uma **jornada personalizada**, entrega prática com correção e mede a evolução de forma comprovável. O **Mentor com IA** guia até a resposta sem entregá-la pronta, e o produto continua útil **mesmo quando a IA está indisponível**.',
+        en: 'Virtual **skill-development** assistant built with GSW. It finds the learner’s real starting point, builds a **personalized journey**, delivers graded practice and measures progress in a verifiable way. The **AI Mentor** guides learners to the answer without handing it over, and the product stays useful **even when the AI is unavailable**.',
+        es: 'Asistente virtual de **desarrollo de habilidades** creado con GSW. Descubre el punto de partida real del aprendiz, arma un **recorrido personalizado**, entrega práctica con corrección y mide la evolución de forma comprobable. El **Mentor con IA** guía hasta la respuesta sin entregarla lista, y el producto sigue siendo útil **incluso cuando la IA no está disponible**.',
+      },
+      features: [
+        {
+          pt: '**Planejamento de objetivos com IA**: o aprendiz descreve o que quer aprender, responde uma entrevista objetiva e recebe uma proposta formada por Habilidades reais do catálogo.',
+          en: '**AI goal planning**: the learner describes what they want to learn, answers a short objective interview and gets a proposal made of real Skills from the catalog.',
+          es: '**Planificación de objetivos con IA**: el aprendiz describe lo que quiere aprender, responde una entrevista objetiva y recibe una propuesta formada por Habilidades reales del catálogo.',
+        },
+        {
+          pt: '**Diagnóstico e trilha adaptativa**: cada Habilidade começa com um diagnóstico, segue Competências em ordem e recomenda a próxima atividade na dificuldade certa.',
+          en: '**Diagnosis and adaptive path**: each Skill starts with a diagnostic, follows Competencies in order and recommends the next activity at the right difficulty.',
+          es: '**Diagnóstico y ruta adaptativa**: cada Habilidad empieza con un diagnóstico, sigue Competencias en orden y recomienda la próxima actividad en la dificultad adecuada.',
+        },
+        {
+          pt: '**Prática com correção**: questões objetivas, ordenação, tradução, escolha por imagem e **exercícios de código** executados no navegador com WebContainers e avaliados por rubrica.',
+          en: '**Graded practice**: multiple choice, ordering, translation, image choice and **coding exercises** that run in the browser with WebContainers and are graded by rubric.',
+          es: '**Práctica con corrección**: preguntas objetivas, ordenamiento, traducción, elección por imagen y **ejercicios de código** ejecutados en el navegador con WebContainers y evaluados por rúbrica.',
+        },
+        {
+          pt: '**Mentor com contexto**: conversa que conhece a atividade atual, dá dicas progressivas, guarda memórias do aprendiz e propõe ações que o usuário confirma.',
+          en: '**Context-aware Mentor**: a chat that knows the current activity, gives progressive hints, keeps learner memories and proposes actions the user confirms.',
+          es: '**Mentor con contexto**: conversación que conoce la actividad actual, da pistas progresivas, guarda memorias del aprendiz y propone acciones que el usuario confirma.',
+        },
+        {
+          pt: '**Gamificação e painel de Progresso**: XP, níveis, sequência de dias, conquistas e lembretes por notificação push.',
+          en: '**Gamification and Progress panel**: XP, levels, daily streaks, achievements and push-notification reminders.',
+          es: '**Gamificación y panel de Progreso**: XP, niveles, racha de días, logros y recordatorios por notificación push.',
+        },
+      ],
+      techGroups: [
+        {
+          label: { pt: 'Frontend', en: 'Frontend', es: 'Frontend' },
+          techs: ['react', 'typescript', 'tailwind', 'vite'],
+        },
+        {
+          label: { pt: 'Backend', en: 'Backend', es: 'Backend' },
+          techs: ['python', 'fastapi'],
+        },
+        {
+          label: {
+            pt: 'Persistência e busca vetorial',
+            en: 'Persistence and vector search',
+            es: 'Persistencia y búsqueda vectorial',
+          },
+          techs: ['postgresql', 'redis'],
+        },
+        {
+          label: {
+            pt: 'Infraestrutura e testes',
+            en: 'Infrastructure and testing',
+            es: 'Infraestructura y pruebas',
+          },
+          techs: ['aws', 'terraform', 'docker', 'vitest', 'playwright', 'pytest'],
+        },
+      ],
+      contributions: [
+        {
+          pt: 'Fui o **maior contribuidor** do repositório como Dev Team, com entregas no web, no servidor e na infraestrutura.',
+          en: 'Was the **top contributor** to the repository as Dev Team, delivering across the web app, the server and the infrastructure.',
+          es: 'Fui el **principal contribuidor** del repositorio como Dev Team, con entregas en la web, el servidor y la infraestructura.',
+        },
+        {
+          pt: 'Fiquei responsável pelo **Mentor**: conversas com resumos automáticos, **memórias privadas do aprendiz**, ações sobre Habilidades confirmadas pelo usuário e respostas sobre gamificação a partir dos dados do próprio sistema.',
+          en: 'Owned the **Mentor**: conversations with automatic summaries, **private learner memories**, Skill actions confirmed by the user and gamification answers grounded on the system’s own data.',
+          es: 'Fui responsable del **Mentor**: conversaciones con resúmenes automáticos, **memorias privadas del aprendiz**, acciones sobre Habilidades confirmadas por el usuario y respuestas sobre gamificación a partir de los datos del propio sistema.',
+        },
+        {
+          pt: 'Implementei a **cota mensal de IA** compartilhada, com medição de consumo e pausa automática no limite, e montei **evals** do Mentor publicadas no Langfuse.',
+          en: 'Built the shared **monthly AI quota**, with usage metering and an automatic pause at the limit, and set up Mentor **evals** published to Langfuse.',
+          es: 'Implementé la **cuota mensual de IA** compartida, con medición de consumo y pausa automática en el límite, y armé **evals** del Mentor publicados en Langfuse.',
+        },
+        {
+          pt: 'Provisionei o **staging na AWS com Terraform** dentro de um orçamento de US$ 100 por mês, com pipelines de deploy no GitHub Actions e análise de qualidade no SonarCloud.',
+          en: 'Provisioned the **AWS staging environment with Terraform** within a US$ 100 monthly budget, with GitHub Actions deploy pipelines and SonarCloud quality analysis.',
+          es: 'Aprovisioné el **staging en AWS con Terraform** dentro de un presupuesto de US$ 100 al mes, con pipelines de deploy en GitHub Actions y análisis de calidad en SonarCloud.',
+        },
+        {
+          pt: 'Entreguei o **painel de Progresso**, lembretes de sequência por **web push**, o resumo de Habilidade concluída, questões de escolha por imagem e recursos de **privacidade**, como faixa etária no cadastro e exportação dos dados em planilha.',
+          en: 'Delivered the **Progress panel**, streak reminders via **web push**, the completed-Skill summary, image-choice questions and **privacy** features such as the age range at sign-up and data export as a spreadsheet.',
+          es: 'Entregué el **panel de Progreso**, recordatorios de racha por **web push**, el resumen de Habilidad concluida, preguntas de elección por imagen y funciones de **privacidad**, como el rango de edad en el registro y la exportación de datos en planilla.',
+        },
+      ],
+      lessons: [
+        {
+          pt: '**Uso consciente de IA** começa no desenho: separar o que é lógica da aplicação do que vai para o modelo reduz custo e mantém o produto útil quando a IA falha.',
+          en: '**Mindful AI use** starts at design time: separating application logic from what goes to the model cuts cost and keeps the product useful when the AI fails.',
+          es: 'El **uso consciente de IA** empieza en el diseño: separar la lógica de la aplicación de lo que va al modelo reduce costos y mantiene el producto útil cuando la IA falla.',
+        },
+        {
+          pt: '**Evals e observabilidade** transformam a qualidade de um agente em números, em vez de impressões de quem testou.',
+          en: '**Evals and observability** turn an agent’s quality into numbers instead of a tester’s impressions.',
+          es: 'Los **evals y la observabilidad** convierten la calidad de un agente en números, en lugar de impresiones de quien probó.',
+        },
+        {
+          pt: 'Fechar tarefa no quadro com a **CI vermelha** gera retrabalho: o critério de pronto precisa incluir pipeline verde e deploy validado.',
+          en: 'Closing a ticket while **CI is red** creates rework: the definition of done must include a green pipeline and a validated deploy.',
+          es: 'Cerrar una tarea en el tablero con la **CI en rojo** genera retrabajo: el criterio de terminado debe incluir pipeline verde y deploy validado.',
+        },
+      ],
+      hardSkills: [
+        {
+          icon: 'IconRobot',
+          label: {
+            pt: 'Agentes e evals de IA com Agno e Langfuse',
+            en: 'AI agents and evals with Agno and Langfuse',
+            es: 'Agentes y evals de IA con Agno y Langfuse',
+          },
+        },
+        {
+          icon: 'IconBrain',
+          label: {
+            pt: 'PLN com embeddings e pgvector',
+            en: 'NLP with embeddings and pgvector',
+            es: 'PLN con embeddings y pgvector',
+          },
+        },
+        {
+          icon: 'IconCloud',
+          label: {
+            pt: 'IaC na AWS com Terraform',
+            en: 'IaC on AWS with Terraform',
+            es: 'IaC en AWS con Terraform',
+          },
+        },
+        {
+          icon: 'IconServer',
+          label: {
+            pt: 'Jobs assíncronos com Inngest',
+            en: 'Asynchronous jobs with Inngest',
+            es: 'Jobs asíncronos con Inngest',
+          },
+        },
+        {
+          icon: 'IconCode',
+          label: {
+            pt: 'TanStack Start com React 19',
+            en: 'TanStack Start with React 19',
+            es: 'TanStack Start con React 19',
+          },
+        },
+      ],
+      softSkills: [
+        {
+          icon: 'IconTarget',
+          label: {
+            pt: 'Responsabilidade de ponta a ponta por um módulo',
+            en: 'End-to-end ownership of a module',
+            es: 'Responsabilidad de punta a punta por un módulo',
+          },
+        },
+        {
+          icon: 'IconEye',
+          label: {
+            pt: 'Custo como requisito de produto',
+            en: 'Cost as a product requirement',
+            es: 'Costo como requisito de producto',
+          },
+        },
+        {
+          icon: 'IconUsers',
+          label: {
+            pt: 'Revisão de código no time',
+            en: 'Team code review',
+            es: 'Revisión de código en el equipo',
           },
         },
       ],
